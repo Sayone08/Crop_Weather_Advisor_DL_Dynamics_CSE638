@@ -1,0 +1,18 @@
+# Crop & Weather Advisor — Python 3.10+ (tested on 3.13 and 3.14). Versions pinned for reproducibility.
+dash==4.5.2
+dash-bootstrap-components==2.0.4
+plotly==7.2.0
+pandas==3.0.5
+numpy==2.5.3
+pyarrow==26.0.1
+scikit-learn==1.9.1
+joblib==1.6.0
+requests==2.34.2
+python-dotenv==1.2.3
+APScheduler==3.11.3
+python-docx==1.2.0
+fpdf2==2.9.0
+uharfbuzz==0.57.0
+matplotlib==3.11.2
+gunicorn==27.0.1  # production server used on Render/Linux (not used on Windows)
+pytest==9.1.1
